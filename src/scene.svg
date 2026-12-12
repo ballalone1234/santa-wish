@@ -1,0 +1,360 @@
+<svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Christmas Town at night: Santa, Ellie the elf and Rudy the reindeer beside a big Christmas tree">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34447f"/>
+      <stop offset="0.52" stop-color="#4c5fa8"/>
+      <stop offset="0.8" stop-color="#93a3de"/>
+      <stop offset="0.93" stop-color="#dcc4e6"/>
+      <stop offset="1" stop-color="#f8cfdc"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#fff3cf" stop-opacity="0.75"/><stop offset="1" stop-color="#fff3cf" stop-opacity="0"/></radialGradient>
+    <radialGradient id="warm"><stop offset="0" stop-color="#ffd86b" stop-opacity="0.85"/><stop offset="1" stop-color="#ffd86b" stop-opacity="0"/></radialGradient>
+    <radialGradient id="rosy"><stop offset="0" stop-color="#ff7a6e" stop-opacity="0.8"/><stop offset="1" stop-color="#ff7a6e" stop-opacity="0"/></radialGradient>
+
+    <path id="spark" d="M0 -10 Q1.6 -1.6 10 0 Q1.6 1.6 0 10 Q-1.6 1.6 -10 0 Q-1.6 -1.6 0 -10Z"/>
+    <path id="star5" d="M0 -34 L8.8 -12.1 L32.3 -10.5 L14.3 4.6 L20 27.5 L0 15 L-20 27.5 L-14.3 4.6 L-32.3 -10.5 L-8.8 -12.1Z"/>
+
+    <g id="pine">
+      <path d="M0 -96 L-26 -52 H-13 L-36 -14 H-18 L-44 22 H44 L18 -14 H36 L13 -52 H26Z" fill="#86b3b6"/>
+      <path d="M0 -96 L-15 -70 Q-7 -62 0 -70 Q7 -62 15 -70Z" fill="#eef3fc"/>
+      <path d="M-24 -30 Q-12 -22 0 -30 Q12 -22 24 -30 L16 -40 H-16Z" fill="#eef3fc" opacity=".8"/>
+    </g>
+
+    <g id="house" stroke="#5a3a48" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="36" y="-186" width="28" height="60" fill="#d79a86"/>
+      <rect x="29" y="-197" width="42" height="17" rx="8.5" fill="#fffaf2"/>
+      <rect x="-72" y="-112" width="144" height="116" rx="10" fill="var(--wall)"/>
+      <path d="M-98 -96 Q-50 -146 0 -186 Q50 -146 98 -96 Z" fill="var(--roof)"/>
+      <path d="M-104 -94 Q-52 -150 0 -194 Q52 -150 104 -94 Q92 -80 80 -92 Q70 -104 58 -103 Q52 -118 38 -117 Q30 -134 16 -135 Q8 -150 0 -150 Q-8 -150 -16 -135 Q-30 -134 -38 -117 Q-52 -118 -58 -103 Q-70 -104 -80 -92 Q-92 -80 -104 -94Z" fill="#fffaf2"/>
+      <circle class="glow" cx="-41" cy="-60" r="40" fill="url(#warm)" stroke="none"/>
+      <circle class="glow" cx="41" cy="-60" r="40" fill="url(#warm)" stroke="none"/>
+      <rect x="-57" y="-78" width="32" height="36" rx="9" fill="#ffd86b"/>
+      <path d="M-41 -78 V-42 M-57 -60 H-25" fill="none" stroke-width="3.5"/>
+      <rect x="25" y="-78" width="32" height="36" rx="9" fill="#ffd86b"/>
+      <path d="M41 -78 V-42 M25 -60 H57" fill="none" stroke-width="3.5"/>
+      <path d="M-17 2 V-42 A17 17 0 0 1 17 -42 V2Z" fill="var(--door)"/>
+      <circle cx="0" cy="-40" r="8" fill="none" stroke="#2f7d5b" stroke-width="6"/>
+      <circle cx="0" cy="-48" r="3.4" fill="#e2504a" stroke="none"/>
+      <circle cx="9" cy="-18" r="3" fill="#ffd05a" stroke="none"/>
+      <ellipse cx="0" cy="6" rx="104" ry="13" fill="#e3ebfb" stroke="none"/>
+      <g stroke-width="2.5">
+        <circle class="bulb" cx="-80" cy="-84" r="6.5" fill="#e2504a"/><circle class="bulb b2" cx="-58" cy="-95" r="6.5" fill="#ffd05a"/>
+        <circle class="bulb b3" cx="-38" cy="-109" r="6.5" fill="#7fd0a0"/><circle class="bulb" cx="-16" cy="-127" r="6.5" fill="#7fa6ea"/>
+        <circle class="bulb b2" cx="16" cy="-127" r="6.5" fill="#e2504a"/><circle class="bulb b3" cx="38" cy="-109" r="6.5" fill="#ffd05a"/>
+        <circle class="bulb" cx="58" cy="-95" r="6.5" fill="#7fd0a0"/><circle class="bulb b2" cx="80" cy="-84" r="6.5" fill="#7fa6ea"/>
+      </g>
+    </g>
+
+    <g id="gift" stroke="#5a3a48" stroke-width="4.5" stroke-linejoin="round">
+      <rect x="-34" y="-50" width="68" height="50" rx="7" fill="var(--box)"/>
+      <rect x="-8" y="-50" width="16" height="50" fill="var(--rib)"/>
+      <rect x="-39" y="-64" width="78" height="20" rx="7" fill="var(--box)"/>
+      <rect x="-8" y="-64" width="16" height="20" fill="var(--rib)"/>
+      <path d="M0 -64 C-10 -88 -36 -86 -28 -69 C-24 -62 -8 -62 0 -64 C8 -62 24 -62 28 -69 C36 -86 10 -88 0 -64Z" fill="var(--rib)"/>
+    </g>
+
+    <g id="ball">
+      <rect x="-4.5" y="-18" width="9" height="8" rx="2" fill="#ffd05a" stroke="#5a3a48" stroke-width="2.5"/>
+      <circle r="12.5" fill="var(--c)" stroke="#5a3a48" stroke-width="3.5"/>
+      <circle cx="-4" cy="-4.5" r="3.6" fill="#fff" opacity=".75"/>
+    </g>
+
+    <path id="tier" d="M0 -250 C-40 -190 -120 -120 -170 -90 Q-150 -60 -120 -70 Q-100 -40 -62 -58 Q-34 -30 0 -52 Q34 -30 62 -58 Q100 -40 120 -70 Q150 -60 170 -90 C120 -120 40 -190 0 -250Z"/>
+    <path id="cap" d="M0 -250 C-16 -224 -40 -198 -60 -180 Q-44 -168 -32 -184 Q-16 -166 0 -186 Q16 -166 32 -184 Q44 -168 60 -180 C40 -198 16 -224 0 -250Z"/>
+
+    <g id="o-red"><use href="#ball" style="--c:#e2504a"/></g>
+    <g id="o-blue"><use href="#ball" style="--c:#7fa6ea"/></g>
+    <g id="o-star"><use href="#star5" transform="scale(.46)" fill="#ffd05a" stroke="#5a3a48" stroke-width="8" stroke-linejoin="round"/><circle cx="-3" cy="-4" r="2.2" fill="#fff" opacity=".8"/></g>
+    <g id="o-cane" fill="none" stroke-linecap="round">
+      <path d="M-6 15 V-5 a8 8 0 0 1 16 0 v4" stroke="#5a3a48" stroke-width="13"/>
+      <path d="M-6 15 V-5 a8 8 0 0 1 16 0 v4" stroke="#fffaf2" stroke-width="7.5"/>
+      <path d="M-6 15 V-5 a8 8 0 0 1 16 0 v4" stroke="#e2504a" stroke-width="7.5" stroke-dasharray="5 6.5" stroke-linecap="butt"/>
+    </g>
+    <g id="o-bell" stroke="#5a3a48" stroke-width="3.5" stroke-linejoin="round">
+      <circle cx="0" cy="12" r="4.5" fill="#e2504a"/>
+      <path d="M0 -15 C-10 -15 -11 -4 -12 5 L-16 10 H16 L12 5 C11 -4 10 -15 0 -15Z" fill="#ffd05a"/>
+      <path d="M-11 4 H11" fill="none" stroke-width="2.5"/>
+      <circle cx="-4" cy="-7" r="2.6" fill="#fff" stroke="none" opacity=".8"/>
+    </g>
+    <g id="o-flake">
+      <circle r="14" fill="#eaf5ff" stroke="#5a3a48" stroke-width="3.5"/>
+      <path d="M0 -9.500 V9.500 M-8.200 -4.750 L8.200 4.750 M-8.200 4.750 L8.200 -4.750" stroke="#5f9fe0" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+      <circle r="2.4" fill="#fff"/>
+    </g>
+    <g id="slot-ring">
+      <circle r="17" fill="#fff6c9" opacity=".45"/>
+      <circle r="12" fill="none" stroke="#fff3b0" stroke-width="4.5"/>
+      <circle r="5" fill="#fffaf2"/>
+    </g>
+    <g id="rd" fill="#27315f" stroke="#27315f" stroke-linecap="round">
+      <ellipse cx="0" cy="0" rx="26" ry="10" stroke="none"/>
+      <path d="M18 -4 L30 -20" stroke-width="9" fill="none"/>
+      <ellipse cx="35" cy="-23" rx="10" ry="6.5" stroke="none"/>
+      <path d="M30 -28 L26 -42 M27 -36 L34 -42 M26 -29 L20 -40" stroke-width="3" fill="none"/>
+      <path d="M18 6 L34 20 M12 8 L24 24 M-18 6 L-36 18 M-12 8 L-28 24" stroke-width="5" fill="none"/>
+      <path d="M-25 -3 L-32 -9" stroke-width="5" fill="none"/>
+    </g>
+    <g id="santa-arm">
+      <rect x="-21" y="-6" width="42" height="86" rx="21" fill="#e2504a"/>
+      <circle cx="-17" cy="96" r="9.5" fill="#3f8f6b"/>
+      <circle cx="0" cy="104" r="21" fill="#3f8f6b"/>
+      <rect x="-27" y="62" width="54" height="25" rx="12.5" fill="#fffaf2"/>
+    </g>
+  </defs>
+
+  <g class="zoom">
+    <!-- sky -->
+    <rect x="-1600" y="-1500" width="4800" height="900" fill="#34447f"/>
+    <rect x="-1600" y="-600" width="4800" height="1300" fill="url(#sky)"/>
+    <g id="stars" fill="#ffe9a6"></g>
+
+    <g class="p-moon">
+      <circle r="190" fill="url(#halo)"/>
+      <circle r="66" fill="#fff3cf"/>
+      <circle cx="-22" cy="-16" r="13" fill="#f6e2ae"/>
+      <circle cx="20" cy="18" r="9" fill="#f6e2ae"/>
+      <circle cx="14" cy="-30" r="6" fill="#f6e2ae"/>
+      <g class="moon-face" fill="none" stroke="#c9a86a" stroke-width="4" stroke-linecap="round">
+        <path d="M-26 2 q8 8 16 0 M10 -6 q8 8 16 0"/><path d="M-12 22 q12 12 26 -2"/>
+      </g>
+    </g>
+
+    <g id="sleigh"><g class="sl-in">
+      <g fill="#ffe08a"><g transform="translate(-86 4) scale(1.5)"><use href="#spark" class="twinkle"/></g><g transform="translate(-128 -8)"><use href="#spark" class="twinkle" style="animation-delay:-.8s"/></g><g transform="translate(-170 8) scale(.8)"><use href="#spark" class="twinkle" style="animation-delay:-1.5s"/></g><g transform="translate(-206 -4) scale(.6)"><use href="#spark" class="twinkle" style="animation-delay:-.4s"/></g></g>
+      <path d="M44 -8 L170 -8" stroke="#27315f" stroke-width="2.5" fill="none"/>
+      <g fill="#27315f">
+        <circle cx="-30" cy="-16" r="17"/>
+        <ellipse cx="-2" cy="-12" rx="15" ry="16"/><circle cx="2" cy="-32" r="10"/><path d="M-7 -37 Q-4 -56 14 -50 Q8 -44 11 -36Z"/>
+        <path d="M-52 -12 V6 Q-52 18 -38 18 H30 Q48 18 52 -6 Q42 6 28 4 H-32 Q-38 2 -38 -12Z"/>
+      </g>
+      <path d="M-54 30 H36 Q56 30 58 12 M-34 18 V30 M24 18 V30" stroke="#27315f" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <use href="#rd" transform="translate(108 -6)"/><g class="rd2"><use href="#rd" transform="translate(186 -12)"/><circle cx="232" cy="-35" r="4.5" fill="#ff6a5e"/></g>
+    </g></g>
+
+    <g id="wish-stars"></g>
+
+    <g fill="#fff" opacity=".16">
+      <g class="cloud"><ellipse cx="300" cy="330" rx="150" ry="26"/><ellipse cx="390" cy="312" rx="90" ry="24"/></g>
+      <g class="cloud c2"><ellipse cx="1120" cy="390" rx="170" ry="24"/><ellipse cx="1030" cy="374" rx="80" ry="22"/></g>
+      <g class="cloud c3"><ellipse cx="700" cy="120" rx="130" ry="20"/><ellipse cx="780" cy="106" rx="70" ry="18"/></g>
+    </g>
+
+    <!-- far hills + pines -->
+    <path d="M-1600 560 Q-1100 470 -600 550 Q-300 590 0 550 Q220 470 440 535 Q650 580 860 520 Q1080 470 1300 510 Q1480 540 1700 530 Q2200 470 3200 560 V2400 H-1600 Z" fill="#bccdf0"/>
+    <g id="pines"></g>
+
+    <!-- mid hill + houses -->
+    <path d="M-1600 650 Q-800 580 0 640 Q260 570 520 622 Q780 660 1040 606 Q1320 560 1600 612 Q2300 680 3200 630 V2400 H-1600Z" fill="#e3ebfb"/>
+
+    <g class="p-h1 house" style="--wall:#f9c6d3;--roof:#c2575c;--door:#8d5a4a"><use href="#house"/>
+      <circle class="smoke" cx="50" cy="-206" r="12" fill="#fff" opacity=".7"/><circle class="smoke" cx="50" cy="-206" r="10" fill="#fff" style="animation-delay:-2.5s"/></g>
+    <g class="p-h2 house" style="--wall:#fbe6c2;--roof:#5d8fc9;--door:#b5484c"><use href="#house"/>
+      <circle class="smoke" cx="50" cy="-206" r="12" fill="#fff" style="animation-delay:-.6s"/><circle class="smoke" cx="50" cy="-206" r="10" fill="#fff" style="animation-delay:-3.1s"/></g>
+    <g class="p-h3 house" style="--wall:#c9e9d8;--roof:#c2575c;--door:#8d5a4a"><use href="#house"/>
+      <circle class="smoke" cx="50" cy="-206" r="12" fill="#fff" style="animation-delay:-1.2s"/><circle class="smoke" cx="50" cy="-206" r="10" fill="#fff" style="animation-delay:-3.6s"/></g>
+    <g class="p-h4 house" style="--wall:#cbd9f7;--roof:#3f8f6b;--door:#b5484c"><use href="#house"/>
+      <circle class="smoke" cx="50" cy="-206" r="12" fill="#fff" style="animation-delay:-1.9s"/><circle class="smoke" cx="50" cy="-206" r="10" fill="#fff" style="animation-delay:-4.3s"/></g>
+
+    <!-- front snow -->
+    <path d="M-1600 760 Q-600 700 0 742 Q400 684 800 722 Q1200 752 1600 704 Q2400 660 3200 740 V2400 H-1600Z" fill="#fffaf2"/>
+    <g fill="#dfe8f8" opacity=".8">
+      <ellipse cx="240" cy="792" rx="120" ry="10"/><ellipse cx="760" cy="868" rx="150" ry="10"/>
+      <ellipse cx="1480" cy="772" rx="110" ry="9"/><ellipse cx="800" cy="1250" rx="170" ry="12"/>
+    </g>
+
+    <g class="p-snowman"><g id="snowman" stroke="#5a3a48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <ellipse cx="0" cy="4" rx="62" ry="10" fill="#cfdcf3" stroke="none"/>
+      <g class="sm-sway">
+        <path d="M-40 -78 L-78 -106 M-66 -98 L-72 -114" fill="none" stroke="#8a5a3c" stroke-width="6"/>
+        <g class="sm-arm"><path d="M0 0 L38 -32 M26 -22 L42 -20" fill="none" stroke="#8a5a3c" stroke-width="6" transform="translate(40 -78)"/></g>
+        <circle cx="0" cy="-42" r="46" fill="#fffaf2"/>
+        <circle cx="0" cy="-112" r="34" fill="#fffaf2"/>
+        <circle cx="0" cy="-52" r="4.5" fill="#5a3a48" stroke="none"/><circle cx="0" cy="-30" r="4.5" fill="#5a3a48" stroke="none"/>
+        <path d="M-30 -90 Q0 -76 30 -90 L28 -77 Q0 -63 -28 -77Z" fill="#e2504a"/><path d="M12 -80 l16 4 l-4 30 l-15 -4Z" fill="#e2504a"/>
+        <circle cx="-12" cy="-120" r="4.5" fill="#5a3a48" stroke="none"/><circle cx="12" cy="-120" r="4.5" fill="#5a3a48" stroke="none"/>
+        <path d="M0 -113 L27 -107 L0 -103Z" fill="#f0913a" stroke-width="3.5"/>
+        <path d="M-13 -99 Q0 -90 13 -99" fill="none" stroke-width="3.5"/>
+        <g class="sm-hat"><rect x="-31" y="-147" width="62" height="10" rx="5" fill="#4a3340"/><rect x="-21" y="-178" width="42" height="34" rx="5" fill="#4a3340"/><rect x="-18.500" y="-157" width="37" height="8" fill="#e2504a" stroke="none"/></g>
+      </g>
+    </g></g>
+
+    <rect id="dim" x="-1600" y="-1500" width="4800" height="3900" fill="#1f2757"/>
+
+    <!-- the wish tree -->
+    <g id="tree" transform="translate(800 734) scale(1.15)">
+      <circle id="tree-glow" cx="0" cy="-200" r="260" fill="url(#halo)"/>
+      <rect x="-22" y="-62" width="44" height="70" rx="6" fill="#9a6a48" stroke="#5a3a48" stroke-width="5"/>
+      <g id="tree-body" stroke-linejoin="round">
+        <use href="#tier" style="fill:var(--t1);stroke:var(--ts)" stroke-width="5"/>
+        <g transform="translate(0 -105) scale(.78)"><use href="#tier" style="fill:var(--t2);stroke:var(--ts)" stroke-width="6.4"/></g>
+        <g transform="translate(0 -205) scale(.56)"><use href="#tier" style="fill:var(--t3);stroke:var(--ts)" stroke-width="8.9"/><use href="#cap" style="fill:var(--cap);stroke:var(--ts)" stroke-width="7"/></g>
+      </g>
+      <g id="tree-snow" style="fill:var(--cap)">
+        <path d="M-150 -96 Q-120 -112 -96 -100 Q-110 -84 -132 -86Z"/>
+        <path d="M150 -96 Q120 -112 96 -100 Q110 -84 132 -86Z"/>
+        <path d="M-116 -188 Q-92 -202 -72 -192 Q-84 -178 -102 -180Z"/>
+        <path d="M116 -188 Q92 -202 72 -192 Q84 -178 102 -180Z"/>
+        <g class="extra-snow">
+          <path d="M-60 -128 Q-30 -146 0 -132 Q30 -146 60 -128 Q30 -120 0 -124 Q-30 -120 -60 -128Z"/>
+          <path d="M-44 -222 Q-20 -236 0 -226 Q20 -236 44 -222 Q20 -214 0 -218 Q-20 -214 -44 -222Z"/>
+        </g>
+      </g>
+      <g id="tree-lights" fill="none" stroke-linecap="round" stroke-width="9" stroke-dasharray="0 69">
+        <g class="la" stroke="#ffe08a" stroke-dashoffset="0"><path d="M-122 -124 Q0 -72 126 -118"/><path d="M-92 -208 Q0 -168 96 -202"/><path d="M-54 -276 Q0 -250 56 -272"/></g>
+        <g class="lb" stroke="#ff9ec4" stroke-dashoffset="23"><path d="M-122 -124 Q0 -72 126 -118"/><path d="M-92 -208 Q0 -168 96 -202"/><path d="M-54 -276 Q0 -250 56 -272"/></g>
+        <g class="lc" stroke="#9fd2ff" stroke-dashoffset="46"><path d="M-122 -124 Q0 -72 126 -118"/><path d="M-92 -208 Q0 -168 96 -202"/><path d="M-54 -276 Q0 -250 56 -272"/></g>
+      </g>
+      <g id="tree-slots"></g>
+      <g id="tree-orn"></g>
+      <g id="tree-rays" transform="translate(0 -366)"><g class="rays" fill="#fff3b0" opacity=".3"><path d="M0 -44 L-10 -150 L10 -150Z" transform="rotate(0)"/><path d="M0 -44 L-10 -150 L10 -150Z" transform="rotate(45)"/><path d="M0 -44 L-10 -150 L10 -150Z" transform="rotate(90)"/><path d="M0 -44 L-10 -150 L10 -150Z" transform="rotate(135)"/><path d="M0 -44 L-10 -150 L10 -150Z" transform="rotate(180)"/><path d="M0 -44 L-10 -150 L10 -150Z" transform="rotate(225)"/><path d="M0 -44 L-10 -150 L10 -150Z" transform="rotate(270)"/><path d="M0 -44 L-10 -150 L10 -150Z" transform="rotate(315)"/></g></g>
+      <g id="tree-star">
+        <circle class="pulse" cx="0" cy="-366" r="62" fill="url(#warm)"/>
+        <g transform="translate(0 -366)"><use class="beat" href="#star5" fill="#ffd05a" stroke="#5a3a48" stroke-width="4.5" stroke-linejoin="round"/></g>
+        <circle cx="-7" cy="-374" r="4" fill="#fff" opacity=".8"/>
+      </g>
+    </g>
+    <ellipse cx="800" cy="742" rx="74" ry="13" fill="#fffaf2"/>
+    <g id="fx-burst" fill="#ffe08a"></g>
+
+    <g class="p-g1 gift" style="--box:#f7a8c4;--rib:#ffd05a"><ellipse cx="0" cy="2" rx="46" ry="8" fill="#cfdcf3"/><g class="gift-j"><use href="#gift"/></g></g>
+    <g class="p-g2 gift g2" style="--box:#9db8ee;--rib:#e2504a"><ellipse cx="0" cy="2" rx="46" ry="8" fill="#cfdcf3"/><g class="gift-j"><use href="#gift"/></g></g>
+
+    <g class="p-bunny"><g id="bunny" stroke="#5a3a48" stroke-width="4" stroke-linejoin="round">
+      <ellipse cx="0" cy="4" rx="30" ry="6" fill="#cfdcf3" stroke="none"/>
+      <g class="bhop">
+        <circle cx="-22" cy="-16" r="8" fill="#fff"/>
+        <ellipse cx="0" cy="-16" rx="24" ry="17" fill="#fffaf2"/>
+        <path d="M12 -40 C8 -68 22 -72 22 -42Z" fill="#fffaf2"/><path d="M24 -42 C28 -68 42 -64 32 -40Z" fill="#fffaf2"/>
+        <circle cx="22" cy="-32" r="14" fill="#fffaf2"/>
+        <circle cx="27" cy="-35" r="2.8" fill="#5a3a48" stroke="none"/><circle cx="35.500" cy="-29" r="2.6" fill="#f5a3a0" stroke="none"/>
+        <ellipse cx="19" cy="-26" rx="4.5" ry="2.8" fill="#f7a8b0" stroke="none"/>
+      </g>
+    </g></g>
+
+    <!-- ===================== SANTA ===================== -->
+    <g class="p-santa"><g id="santa" tabindex="0" role="button" aria-label="Santa">
+      <ellipse cx="0" cy="4" rx="118" ry="15" fill="#cfdcf3"/>
+      <g stroke="#5a3a48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+        <rect x="-64" y="-32" width="56" height="34" rx="15" fill="#4a3340"/>
+        <rect x="8" y="-32" width="56" height="34" rx="15" fill="#4a3340"/>
+        <g class="bob">
+          <g transform="translate(-74 -166)"><use href="#santa-arm" transform="rotate(30)"/></g>
+          <g transform="translate(74 -170)"><g class="wave"><use href="#santa-arm"/></g></g>
+          <rect x="-52" y="-62" width="40" height="38" rx="8" fill="#d8433f"/>
+          <rect x="12" y="-62" width="40" height="38" rx="8" fill="#d8433f"/>
+          <ellipse cx="0" cy="-122" rx="94" ry="90" fill="#e2504a"/>
+          <rect x="-14" y="-200" width="28" height="160" rx="10" fill="#fffaf2"/>
+          <path d="M-90 -80 Q0 -22 90 -80 Q96 -58 80 -46 Q0 2 -80 -46 Q-96 -58 -90 -80Z" fill="#fffaf2"/>
+          <path d="M-93 -132 Q0 -102 93 -132 L94 -106 Q0 -76 -94 -106Z" fill="#4a3340"/>
+          <rect x="-23" y="-124" width="46" height="38" rx="9" fill="#ffd05a"/>
+          <rect x="-10" y="-113" width="20" height="16" rx="4" fill="#4a3340" stroke="none"/>
+          <!-- head -->
+          <circle cx="-60" cy="-236" r="11" fill="#ffd9c2"/><circle cx="60" cy="-236" r="11" fill="#ffd9c2"/>
+          <circle cx="0" cy="-234" r="62" fill="#ffd9c2"/>
+          <path d="M-58 -288 C-50 -354 8 -378 50 -354 C78 -338 90 -312 92 -290 C74 -302 64 -298 58 -288 Z" fill="#e2504a"/>
+          <circle cx="94" cy="-282" r="19" fill="#fffaf2"/>
+          <path d="M-66 -244 C-88 -204 -64 -172 -46 -168 C-42 -146 -14 -134 0 -144 C14 -134 42 -146 46 -168 C64 -172 88 -204 66 -244 C42 -214 -42 -214 -66 -244Z" fill="#fffaf2"/>
+          <path class="mouth" d="M-10 -210 Q0 -192 10 -210Z" fill="#a8404a" stroke-width="4"/>
+          <path d="M0 -224 C-10 -238 -42 -234 -48 -214 C-32 -204 -10 -208 0 -216 C10 -208 32 -204 48 -214 C42 -234 10 -238 0 -224Z" fill="#fffaf2"/>
+          <circle cx="0" cy="-231" r="11.5" fill="#f5a3a0"/>
+          <ellipse cx="-39" cy="-235" rx="11" ry="7" fill="#f7a8b0" stroke="none" opacity=".8"/>
+          <ellipse cx="39" cy="-235" rx="11" ry="7" fill="#f7a8b0" stroke="none" opacity=".8"/>
+          <g class="blink" stroke="none"><circle cx="-23" cy="-248" r="7" fill="#5a3a48"/><circle cx="23" cy="-248" r="7" fill="#5a3a48"/>
+            <circle cx="-25" cy="-250.5" r="2.4" fill="#fff"/><circle cx="21" cy="-250.5" r="2.4" fill="#fff"/></g>
+          <rect x="-72" y="-296" width="144" height="36" rx="18" fill="#fffaf2"/>
+        </g>
+      </g>
+    </g></g>
+
+    <!-- ===================== ELLIE ===================== -->
+    <g class="p-ellie"><g id="ellie" tabindex="0" role="button" aria-label="Ellie">
+      <ellipse cx="0" cy="4" rx="70" ry="11" fill="#cfdcf3"/>
+      <g stroke="#5a3a48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+        <ellipse cx="-27" cy="-8" rx="24" ry="12" fill="#2f7d5b"/><circle cx="-50" cy="-12" r="6" fill="#ffd05a" stroke-width="3.5"/>
+        <ellipse cx="27" cy="-8" rx="24" ry="12" fill="#2f7d5b"/><circle cx="50" cy="-12" r="6" fill="#ffd05a" stroke-width="3.5"/>
+        <g class="bob">
+          <rect x="-29" y="-58" width="18" height="48" rx="8" fill="#fffaf2"/>
+          <rect x="11" y="-58" width="18" height="48" rx="8" fill="#fffaf2"/>
+          <path d="M-29 -40 h18 M-29 -26 h18 M11 -40 h18 M11 -26 h18" stroke="#e2504a" stroke-width="6" stroke-linecap="butt" fill="none"/>
+          <g transform="translate(30 -112)"><g transform="rotate(-34)">
+            <rect x="-10" y="-4" width="20" height="50" rx="10" fill="#4fa37a"/><circle cx="0" cy="52" r="10" fill="#ffe0cc"/></g></g>
+          <g transform="translate(-30 -112)"><g class="wand">
+            <path d="M0 50 V118" stroke="#c98b4a" stroke-width="7" fill="none"/>
+            <path d="M0 50 V118" stroke="#e7b77c" stroke-width="2.5" fill="none"/>
+            <rect x="-10" y="-4" width="20" height="50" rx="10" fill="#4fa37a"/><circle cx="0" cy="52" r="10" fill="#ffe0cc"/>
+            <circle class="pulse" cx="0" cy="132" r="44" fill="url(#warm)" stroke="none"/>
+            <use href="#star5" transform="translate(0 132) scale(.62) rotate(37)" fill="#ffd05a" stroke-width="7"/>
+          </g></g>
+          <path d="M-30 -122 Q-62 -72 -56 -46 Q-28 -58 0 -44 Q28 -58 56 -46 Q62 -72 30 -122 Z" fill="#4fa37a"/>
+          <path d="M-45 -74 Q0 -60 45 -74" stroke="#e2504a" stroke-width="9" fill="none" stroke-linecap="butt"/>
+          <circle cx="0" cy="-68" r="7" fill="#ffd05a" stroke-width="3.5"/>
+          <path d="M-36 -124 Q-22 -98 0 -112 Q22 -98 36 -124 Q0 -140 -36 -124Z" fill="#e2504a"/>
+          <!-- head -->
+          <circle cx="-52" cy="-140" r="17" fill="#e8894a"/><circle cx="52" cy="-140" r="17" fill="#e8894a"/>
+          <path d="M-44 -176 L-86 -198 Q-76 -160 -46 -152Z" fill="#ffe0cc"/>
+          <path d="M44 -176 L86 -198 Q76 -160 46 -152Z" fill="#ffe0cc"/>
+          <circle cx="0" cy="-170" r="52" fill="#ffe0cc"/>
+          <path d="M-52 -174 C-56 -226 56 -226 52 -174 C34 -198 12 -202 0 -190 C-14 -204 -34 -198 -52 -174Z" fill="#e8894a"/>
+          <ellipse cx="-33" cy="-153" rx="10" ry="6.5" fill="#f7a8b0" stroke="none" opacity=".85"/>
+          <ellipse cx="33" cy="-153" rx="10" ry="6.5" fill="#f7a8b0" stroke="none" opacity=".85"/>
+          <g class="blink" stroke="none" style="animation-delay:-1.3s"><ellipse cx="-19" cy="-166" rx="7.5" ry="9.5" fill="#5a3a48"/><ellipse cx="19" cy="-166" rx="7.5" ry="9.5" fill="#5a3a48"/>
+            <circle cx="-21.5" cy="-169.5" r="2.8" fill="#fff"/><circle cx="16.5" cy="-169.5" r="2.8" fill="#fff"/></g>
+          <path class="mouth" d="M-11 -148 Q0 -134 11 -148Z" fill="#a8404a" stroke-width="4"/>
+          <path d="M-46 -202 C-44 -254 -6 -290 34 -272 C56 -262 66 -246 68 -230 C54 -242 44 -234 46 -202 Z" fill="#2f7d5b"/>
+          <path d="M-52 -206 Q0 -226 52 -206 L52 -188 Q0 -208 -52 -188Z" fill="#e2504a"/>
+          <circle cx="70" cy="-224" r="10" fill="#ffd05a" stroke-width="4"/>
+        </g>
+      </g>
+    </g></g>
+
+    <!-- ===================== RUDY ===================== -->
+    <g class="p-rudy"><g id="rudy" tabindex="0" role="button" aria-label="Rudy">
+      <ellipse cx="0" cy="4" rx="86" ry="12" fill="#cfdcf3"/>
+      <g stroke="#5a3a48" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+        <g class="tail"><path d="M50 -44 C70 -66 92 -58 84 -40 C80 -30 62 -30 50 -44Z" fill="#fbeedd"/></g>
+        <ellipse cx="-48" cy="-14" rx="26" ry="15" fill="#c98e5e"/>
+        <ellipse cx="48" cy="-14" rx="26" ry="15" fill="#c98e5e"/>
+        <g class="bob">
+          <ellipse cx="0" cy="-64" rx="58" ry="56" fill="#c98e5e"/>
+          <ellipse cx="0" cy="-52" rx="33" ry="38" fill="#fbeedd" stroke="none"/>
+        </g>
+        <rect x="-31" y="-62" width="24" height="62" rx="12" fill="#c98e5e"/>
+        <rect x="7" y="-62" width="24" height="62" rx="12" fill="#c98e5e"/>
+        <path d="M-31 -14 h24 v2 a12 12 0 0 1 -24 0Z" fill="#6b4636"/>
+        <path d="M7 -14 h24 v2 a12 12 0 0 1 -24 0Z" fill="#6b4636"/>
+        <g class="bob">
+          <!-- antlers -->
+          <g fill="none">
+            <path d="M-26 -198 C-34 -224 -40 -238 -54 -252 M-37 -226 C-48 -228 -58 -224 -66 -214 M-44 -240 C-38 -248 -34 -256 -34 -266" stroke="#5a3a48" stroke-width="21"/>
+            <path d="M26 -198 C34 -224 40 -238 54 -252 M37 -226 C48 -228 58 -224 66 -214 M44 -240 C38 -248 34 -256 34 -266" stroke="#5a3a48" stroke-width="21"/>
+            <path d="M-26 -198 C-34 -224 -40 -238 -54 -252 M-37 -226 C-48 -228 -58 -224 -66 -214 M-44 -240 C-38 -248 -34 -256 -34 -266" stroke="#f0d2a8" stroke-width="11"/>
+            <path d="M26 -198 C34 -224 40 -238 54 -252 M37 -226 C48 -228 58 -224 66 -214 M44 -240 C38 -248 34 -256 34 -266" stroke="#f0d2a8" stroke-width="11"/>
+          </g>
+          <g class="ear-l"><path d="M-48 -176 C-88 -204 -112 -184 -104 -164 C-96 -148 -68 -150 -50 -158Z" fill="#c98e5e"/>
+            <path d="M-62 -172 C-82 -184 -96 -176 -92 -166 C-86 -158 -72 -160 -62 -164Z" fill="#f7b6c2" stroke="none"/></g>
+          <g class="ear-r"><path d="M48 -176 C88 -204 112 -184 104 -164 C96 -148 68 -150 50 -158Z" fill="#c98e5e"/>
+            <path d="M62 -172 C82 -184 96 -176 92 -166 C86 -158 72 -160 62 -164Z" fill="#f7b6c2" stroke="none"/></g>
+          <ellipse cx="0" cy="-154" rx="63" ry="55" fill="#c98e5e"/>
+          <g fill="#fbeedd" stroke="none"><circle cx="-14" cy="-192" r="5.5"/><circle cx="6" cy="-198" r="4.5"/><circle cx="22" cy="-188" r="5"/></g>
+          <ellipse cx="0" cy="-134" rx="35" ry="26" fill="#fbeedd"/>
+          <ellipse cx="-45" cy="-146" rx="10" ry="6.5" fill="#f7a8b0" stroke="none" opacity=".85"/>
+          <ellipse cx="45" cy="-146" rx="10" ry="6.5" fill="#f7a8b0" stroke="none" opacity=".85"/>
+          <g class="blink" stroke="none" style="animation-delay:-2.6s"><ellipse cx="-27" cy="-166" rx="7.5" ry="9.5" fill="#5a3a48"/><ellipse cx="27" cy="-166" rx="7.5" ry="9.5" fill="#5a3a48"/>
+            <circle cx="-29.5" cy="-169.5" r="2.8" fill="#fff"/><circle cx="24.5" cy="-169.5" r="2.8" fill="#fff"/></g>
+          <path d="M-10 -124 Q0 -114 10 -124" fill="none" stroke-width="4.5"/>
+          <ellipse class="mouth mouth-o" cx="0" cy="-119" rx="7.5" ry="6" fill="#a8404a" stroke-width="3.5"/>
+          <circle class="pulse" cx="0" cy="-146" r="30" fill="url(#rosy)" stroke="none"/>
+          <circle cx="0" cy="-146" r="14.5" fill="#ec4a40"/>
+          <circle cx="-4.5" cy="-150.5" r="4" fill="#fff" stroke="none" opacity=".8"/>
+          <!-- scarf -->
+          <path d="M22 -104 l26 6 l-8 50 l-24 -6Z" fill="#3f8f6b"/>
+          <path d="M-50 -116 Q0 -92 50 -116 L48 -94 Q0 -70 -48 -94Z" fill="#3f8f6b"/>
+          <path d="M-26 -103 l-2 21 M0 -98 v22 M26 -103 l2 21" stroke="#fffaf2" stroke-width="6" stroke-linecap="butt" fill="none"/>
+        </g>
+      </g>
+    </g></g>
+
+    <g id="snow" fill="#fff"></g>
+    <g id="fx-top"></g>
+  </g>
+</svg>

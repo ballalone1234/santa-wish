@@ -1,0 +1,5 @@
+test/shots/
+tools/takes/
+__pycache__/
+.env
+*.log

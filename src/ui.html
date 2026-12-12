@@ -1,0 +1,104 @@
+<h1 class="title" id="title" aria-live="polite"><span class="t1"></span> <span class="t2"></span></h1>
+
+<div class="hud">
+  <button class="round" id="skip" type="button" hidden data-i18n-label="skip">
+    <svg viewBox="0 0 32 32" fill="currentColor"><path d="M5 7l11 9-11 9zM16 7l11 9-11 9z"/></svg>
+  </button>
+  <button class="round" id="lang" type="button" aria-label="เปลี่ยนภาษา / Change language">ไทย</button>
+  <button class="round" id="sound" type="button" aria-pressed="true" data-i18n-label="sound">
+    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 12h5l7-6v20l-7-6H5z" fill="currentColor"/>
+      <path class="wave-on" d="M22 11q4 5 0 10M25.5 7.5q7 8.500 0 17"/>
+      <path class="wave-off" d="M22 12l7 8M29 12l-7 8"/>
+    </svg>
+  </button>
+</div>
+
+<!-- Ellie's guide card: left on wide screens, bottom sheet on phones -->
+<aside class="panel" id="panel" data-v="decorate wish">
+  <div class="ellie-say">
+    <svg class="ellie-face" viewBox="-80 -298 160 180" aria-hidden="true"><use href="#ellie"/></svg>
+    <p id="say" aria-live="polite"></p>
+  </div>
+
+  <section data-v="decorate">
+    <div class="tray" id="tray">
+      <button class="orn-btn" type="button" aria-pressed="false" data-orn="red" data-i18n-label="orn.red"><svg viewBox="-22 -24 44 46"><use href="#o-red"/></svg></button>
+      <button class="orn-btn" type="button" aria-pressed="false" data-orn="blue" data-i18n-label="orn.blue"><svg viewBox="-22 -24 44 46"><use href="#o-blue"/></svg></button>
+      <button class="orn-btn" type="button" aria-pressed="false" data-orn="star" data-i18n-label="orn.star"><svg viewBox="-22 -22 44 44"><use href="#o-star"/></svg></button>
+      <button class="orn-btn" type="button" aria-pressed="false" data-orn="cane" data-i18n-label="orn.cane"><svg viewBox="-20 -22 44 46"><use href="#o-cane"/></svg></button>
+      <button class="orn-btn" type="button" aria-pressed="false" data-orn="bell" data-i18n-label="orn.bell"><svg viewBox="-22 -22 44 44"><use href="#o-bell"/></svg></button>
+      <button class="orn-btn" type="button" aria-pressed="false" data-orn="flake" data-i18n-label="orn.flake"><svg viewBox="-22 -22 44 44"><use href="#o-flake"/></svg></button>
+    </div>
+    <div class="row">
+      <div class="count" id="count" aria-hidden="true"><span>★</span><span>★</span><span>★</span></div>
+      <button class="btn small" id="help" type="button">🪄 <span data-i18n="decorate.help"></span></button>
+    </div>
+  </section>
+
+  <section data-v="wish">
+    <div class="cats" id="cats" role="radiogroup">
+      <button class="chip cat" type="button" role="radio" data-cat="happy">🎁 <span data-i18n="cat.happy"></span></button>
+      <button class="chip cat" type="button" role="radio" data-cat="family">❤️ <span data-i18n="cat.family"></span></button>
+      <button class="chip cat" type="button" role="radio" data-cat="dream">⭐ <span data-i18n="cat.dream"></span></button>
+      <button class="chip cat" type="button" role="radio" data-cat="health">🌈 <span data-i18n="cat.health"></span></button>
+    </div>
+    <label class="field"><span><span data-i18n="wish.label"></span> <small id="wish-left">0/200</small></span>
+      <textarea id="wish-text" maxlength="200" rows="3" data-i18n-ph="wish.ph"></textarea></label>
+    <div class="ideas" id="ideas"></div>
+    <label class="field"><span data-i18n="wish.name"></span>
+      <input id="wish-name" maxlength="25" autocomplete="off" data-i18n-ph="wish.name_ph"></label>
+    <p class="note" data-i18n="wish.private"></p>
+    <p class="err" id="wish-err" role="alert" hidden></p>
+  </section>
+
+  <div class="nav">
+    <button class="btn back" id="back" type="button"></button>
+    <button class="btn next" id="next" type="button"></button>
+  </div>
+</aside>
+
+<!-- Santa's letter -->
+<div class="letter-wrap" data-v="letter">
+  <button class="envelope" id="envelope" type="button">
+    <span class="flap"></span><span class="seal">★</span>
+    <span class="tap" data-i18n="letter.tap"></span>
+  </button>
+  <div class="letter" id="letter" hidden>
+    <h2 data-i18n="letter.dear"></h2>
+    <p data-i18n="letter.body"></p>
+    <p class="sign" data-i18n="letter.sign"></p>
+    <button class="cta inline" id="lets-go" type="button" data-i18n="letter.go"></button>
+  </div>
+</div>
+
+<p class="hint" id="hint" data-v="town sent" hidden><span data-i18n="hint.stars"></span></p>
+
+<div class="cta-row">
+  <button class="cta" id="start" type="button" data-v="town"><span class="spark">✦</span><span data-i18n="cta.start"></span><span class="spark">✦</span></button>
+  <button class="cta" id="to-wish" type="button" data-v="light_up"><span class="spark">✦</span><span data-i18n="cta.wish"></span><span class="spark">✦</span></button>
+  <button class="cta" id="again" type="button" data-v="sent"><span data-i18n="cta.again"></span></button>
+  <button class="cta ghost" id="home" type="button" data-v="sent"><span data-i18n="cta.home"></span></button>
+</div>
+
+<!-- the wish show: every wish on this device, one at a time, in random order -->
+<button class="wish-card" id="wish-card" type="button" hidden>
+  <span class="wc-cat" id="wc-cat"></span>
+  <span class="wc-body"><span class="wc-text" id="wc-text"></span><span class="wc-name" id="wc-name"></span></span>
+</button>
+
+<!-- what a character is saying (also the caption when the sound is off) -->
+<div class="talk" id="talk" hidden aria-live="polite"><span id="talk-text"></span></div>
+
+<!-- read a wish star -->
+<div class="modal" id="wish-modal" hidden>
+  <div class="letter" role="dialog" aria-modal="true" aria-labelledby="wm-text">
+    <div class="wm-cat" id="wm-cat"></div>
+    <p class="wm-text" id="wm-text"></p>
+    <p class="sign" id="wm-name"></p>
+    <div class="nav">
+      <button class="btn back" id="wm-remove" type="button" data-i18n="modal.remove"></button>
+      <button class="btn next" id="wm-close" type="button" data-i18n="modal.close"></button>
+    </div>
+  </div>
+</div>

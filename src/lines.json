@@ -1,0 +1,16 @@
+{
+ "s_ho": { "who": "santa", "th": "โฮ่ โฮ่ โฮ่! สุขสันต์วันคริสต์มาส!", "en": "Ho ho ho! Merry Christmas!" },
+ "s_welcome": { "who": "santa", "th": "ยินดีต้อนรับสู่เมืองคริสต์มาส! มาอธิษฐานกับซานต้ากันนะ", "en": "Welcome to Christmas Town! Come and make a wish with me!" },
+ "s_letter": { "who": "santa", "th": "ถึงเพื่อนตัวน้อย คริสต์มาสคือช่วงเวลาแห่งเวทมนตร์และคำอธิษฐาน มาอธิษฐานเรื่องพิเศษด้วยกันกับฉันไหม", "en": "Dear little friend. Christmas is a magical time for wishes. Would you like to make a special wish with me?" },
+ "s_lit": { "who": "santa", "th": "โฮ่ โฮ่ โฮ่! สวยที่สุดเลย เก่งมากเจ้าหนู!", "en": "Ho ho ho! It's beautiful! Well done, little one!" },
+ "s_sent": { "who": "santa", "th": "ซานต้าได้รับคำอธิษฐานของหนูแล้ว ขอให้เป็นจริงนะ", "en": "I got your wish! May it come true!" },
+ "e_hi": { "who": "ellie", "th": "สวัสดีจ้า! ฉันชื่อเอลลี่!", "en": "Hi! I'm Ellie the elf!" },
+ "e_dec0": { "who": "ellie", "th": "แย่แล้ว! ต้นคริสต์มาสยังไม่มีเวทมนตร์เลย มาช่วยกันแต่งนะ แตะของตกแต่ง แล้วแตะจุดที่เรืองแสง", "en": "Oh no! Our Christmas tree has no magic yet! Let's decorate it. Tap a decoration, then tap a glowing spot." },
+ "e_good": { "who": "ellie", "th": "เก่งมาก!", "en": "Great job!" },
+ "e_dec3": { "who": "ellie", "th": "สวยมากเลย! กดเปิดไฟได้แล้ว!", "en": "So pretty! Now light it up!" },
+ "e_wish": { "who": "ellie", "th": "คำอธิษฐานคริสต์มาสของเธอคืออะไรเอ่ย", "en": "What is your Christmas wish?" },
+ "e_empty": { "who": "ellie", "th": "เขียนคำอธิษฐานก่อนนะ", "en": "Write your wish first!" },
+ "r_hi": { "who": "rudy", "th": "ฮี่ฮี่! ผมชื่อรูดี้ จมูกผมเรืองแสงได้ด้วยนะ!", "en": "Hee hee! I'm Rudy! My nose can glow!" },
+ "r_lit": { "who": "rudy", "th": "ว้าว! ต้นไม้มีเวทมนตร์แล้ว!", "en": "Wow! The tree is magical now!" },
+ "r_star": { "who": "rudy", "th": "ดูสิ! คำอธิษฐานกลายเป็นดาวแล้ว!", "en": "Look! Your wish became a star!" }
+}
