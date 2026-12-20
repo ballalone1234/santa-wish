@@ -34,11 +34,12 @@
       'letter.tap': 'Tap to open', 'letter.dear': 'Dear Little Friend,', 'letter.body': 'Christmas is a magical time for wishes. Would you like to make a special wish with me?', 'letter.sign': '— Santa', 'letter.go': "Let's Go!",
       'say.dec1': 'Great job! {n} more to go!', 'decorate.help': 'Help me',
       'orn.red': 'Red ball', 'orn.blue': 'Blue ball', 'orn.star': 'Golden star', 'orn.cane': 'Candy cane', 'orn.bell': 'Christmas bell', 'orn.flake': 'Snowflake',
+      'orn.train': 'Toy train', 'orn.robot': 'Toy robot', 'orn.doll': 'Doll', 'orn.teddy': 'Teddy bear',
       'nav.back': '← Back', 'nav.light': 'Light it up! ✦', 'nav.send': '✨ Send My Wish',
-      'cat.happy': 'Happiness', 'cat.family': 'Family & Friends', 'cat.dream': 'My Dreams', 'cat.health': 'Health & Peace',
+      'cat.fun': 'Fun wishes', 'cat.happy': 'Happiness', 'cat.family': 'Family & Friends', 'cat.dream': 'My Dreams', 'cat.health': 'Health & Peace',
       'wish.label': 'Write your wish', 'wish.ph': 'I wish…', 'wish.name': 'Your name (if you like)', 'wish.name_ph': 'Your name', 'wish.private': 'Your wish stays on this device only.',
       'modal.close': 'Close', 'modal.remove': 'Remove', 'spot': 'Empty spot on the tree', 'star': 'Wish star',
-      ideas: { happy: ['I wish everyone smiles every day.', 'I wish for a fun Christmas party.', 'I wish for lots of laughter.'], family: ['I wish my family is always together.', 'I wish to play with my friends more.', 'I wish Grandma and Grandpa are happy.'], dream: ['When I grow up I want to be…', 'I wish to learn something new.', 'I wish to see snow one day.'], health: ['I wish everyone stays healthy.', 'I wish for a peaceful world.', 'I wish all animals are safe.'] }
+      ideas: { fun: ['I wish I could go on another trip.', 'I wish for a new toy.', 'I wish I could sleep in.', 'I wish I could see dinosaurs.'], happy: ['I wish everyone smiles every day.', 'I wish for a fun Christmas party.', 'I wish for lots of laughter.'], family: ['I wish my family is always together.', 'I wish to play with my friends more.', 'I wish Grandma and Grandpa are happy.'], dream: ['When I grow up I want to be…', 'I wish to learn something new.', 'I wish to see snow one day.'], health: ['I wish everyone stays healthy.', 'I wish for a peaceful world.', 'I wish all animals are safe.'] }
     },
     th: {
       'title.town1': 'ยินดีต้อนรับสู่', 'title.town2': 'เมืองคริสต์มาส!', 'title.lit1': 'ว้าว!', 'title.lit2': 'ต้นไม้มีเวทมนตร์แล้ว!',
@@ -48,16 +49,17 @@
       'letter.tap': 'แตะเพื่อเปิดจดหมาย', 'letter.dear': 'ถึงเพื่อนตัวน้อย', 'letter.body': 'คริสต์มาสคือช่วงเวลาแห่งเวทมนตร์และคำอธิษฐาน มาอธิษฐานเรื่องพิเศษด้วยกันกับฉันไหม?', 'letter.sign': '— ซานต้า', 'letter.go': 'ไปกันเลย!',
       'say.dec1': 'เก่งมาก! อีก {n} ชิ้นนะ', 'decorate.help': 'ช่วยหน่อย',
       'orn.red': 'ลูกบอลแดง', 'orn.blue': 'ลูกบอลฟ้า', 'orn.star': 'ดาวทอง', 'orn.cane': 'ไม้เท้าลูกกวาด', 'orn.bell': 'กระดิ่ง', 'orn.flake': 'เกล็ดหิมะ',
+      'orn.train': 'รถไฟของเล่น', 'orn.robot': 'หุ่นยนต์', 'orn.doll': 'ตุ๊กตา', 'orn.teddy': 'ตุ๊กตาหมี',
       'nav.back': '← กลับ', 'nav.light': 'เปิดไฟ! ✦', 'nav.send': '✨ ส่งคำอธิษฐาน',
-      'cat.happy': 'ความสุข', 'cat.family': 'ครอบครัวและเพื่อน', 'cat.dream': 'ความฝัน', 'cat.health': 'สุขภาพและความสงบ',
+      'cat.fun': 'เรื่องสนุกของหนู', 'cat.happy': 'ความสุข', 'cat.family': 'ครอบครัวและเพื่อน', 'cat.dream': 'ความฝัน', 'cat.health': 'สุขภาพและความสงบ',
       'wish.label': 'เขียนคำอธิษฐาน', 'wish.ph': 'ขอให้…', 'wish.name': 'ชื่อเล่น (ไม่ใส่ก็ได้)', 'wish.name_ph': 'ชื่อเล่น', 'wish.private': 'คำอธิษฐานเก็บไว้ในเครื่องนี้เท่านั้น',
       'modal.close': 'ปิด', 'modal.remove': 'ลบ', 'spot': 'จุดว่างบนต้นไม้', 'star': 'ดาวคำอธิษฐาน',
-      ideas: { happy: ['ขอให้ทุกคนยิ้มได้ทุกวัน', 'ขอให้ปาร์ตี้คริสต์มาสสนุกมาก ๆ', 'ขอให้มีเสียงหัวเราะเยอะ ๆ'], family: ['ขอให้ครอบครัวอยู่ด้วยกันตลอดไป', 'ขอให้ได้เล่นกับเพื่อนบ่อย ๆ', 'ขอให้คุณตาคุณยายมีความสุข'], dream: ['โตขึ้นอยากเป็น…', 'ขอให้ได้เรียนรู้สิ่งใหม่ ๆ', 'ขอให้ได้เห็นหิมะสักครั้ง'], health: ['ขอให้ทุกคนแข็งแรง', 'ขอให้โลกสงบสุข', 'ขอให้สัตว์ทุกตัวปลอดภัย'] }
+      ideas: { fun: ['ขอให้ได้ไปเที่ยวอีก', 'ขอให้ได้ของเล่นชิ้นใหม่', 'ขอให้นอนตื่นสาย', 'ขอให้ได้ไปดูไดโนเสาร์'], happy: ['ขอให้ทุกคนยิ้มได้ทุกวัน', 'ขอให้ปาร์ตี้คริสต์มาสสนุกมาก ๆ', 'ขอให้มีเสียงหัวเราะเยอะ ๆ'], family: ['ขอให้ครอบครัวอยู่ด้วยกันตลอดไป', 'ขอให้ได้เล่นกับเพื่อนบ่อย ๆ', 'ขอให้คุณตาคุณยายมีความสุข'], dream: ['โตขึ้นอยากเป็น…', 'ขอให้ได้เรียนรู้สิ่งใหม่ ๆ', 'ขอให้ได้เห็นหิมะสักครั้ง'], health: ['ขอให้ทุกคนแข็งแรง', 'ขอให้โลกสงบสุข', 'ขอให้สัตว์ทุกตัวปลอดภัย'] }
     }
   };
   const t = (k, vars) => { let s = T[S.lang][k] ?? T.en[k] ?? k; if (vars) for (const v in vars) s = s.replace('{' + v + '}', vars[v]); return s; };
   const line = id => (LINES[id] || {})[S.lang] || (LINES[id] || {}).en || '';
-  const CAT = { happy: '🎁', family: '❤️', dream: '⭐', health: '🌈' };
+  const CAT = { fun: '🧸', happy: '🎁', family: '❤️', dream: '⭐', health: '🌈' };
 
   /* ---------------- sound: effects and the music box are made in the browser, both start after the first tap ---------------- */
   const sfx = (() => {
@@ -260,7 +262,7 @@
 
   /* ---------------- the tree ---------------- */
   const SLOTS = [[-104, -84], [-52, -72], [0, -70], [52, -72], [104, -84], [-72, -166], [-24, -158], [24, -158], [72, -166], [-36, -246], [36, -246], [0, -254], [0, -302]];
-  const TYPES = ['red', 'blue', 'star', 'cane', 'bell', 'flake'];
+  const TYPES = ['red', 'blue', 'star', 'cane', 'bell', 'flake', 'train', 'robot', 'doll', 'teddy'];
   const busy = new Set();
   let sel = null, lastPlaced = -1;
   const renderTree = () => {
@@ -402,7 +404,7 @@
   card.addEventListener('click', () => { if (cardId != null) showWish(cardId); });
 
   /* ---------------- the wish form ---------------- */
-  let cat = 'happy';
+  let cat = 'fun';
   const syncCats = () => {
     $$('#cats .cat').forEach(b => b.setAttribute('aria-checked', b.dataset.cat === cat));
     const box = $('#ideas'); box.textContent = '';

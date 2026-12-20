@@ -60,6 +60,12 @@ body { font-family: "Mali", "Leelawadee UI", "Tahoma", sans-serif; -webkit-tap-h
 .round svg { width: 56%; height: 56%; }
 .round[aria-pressed="false"] .wave-on { display: none; }
 .round[aria-pressed="true"] .wave-off { display: none; }
+.brand-logo {
+  position: absolute; z-index: 2; left: max(14px, 1.6vw); top: max(14px, 2vh);
+  width: clamp(112px, 12vw, 190px); height: auto; padding: 5px 7px;
+  border: 2px solid rgba(31, 39, 87, .18); border-radius: 12px;
+  background: #fff; box-shadow: 0 4px 0 rgba(60, 40, 90, .28);
+}
 
 /* ---------- placement (landscape default, portrait below) ---------- */
 .p-santa { transform: translate(335px, 836px); }
@@ -85,6 +91,7 @@ body { font-family: "Mali", "Leelawadee UI", "Tahoma", sans-serif; -webkit-tap-h
   .title { top: calc(max(14px, 2vh) + clamp(52px, 4.2vw, 72px) + 1.2vh); max-width: 94vw; font-size: clamp(28px, min(9.4vw, 5.2vh), 76px); }
   .title span { display: block; }
   .cta { font-size: clamp(20px, min(6vw, 3.4vh), 40px); bottom: 4.5vh; }
+  .brand-logo { width: clamp(88px, 24vw, 130px); padding: 4px 5px; border-radius: 10px; }
 }
 
 /* ---------- motion ---------- */

@@ -69,6 +69,12 @@ body { font-family: "Mali", "Leelawadee UI", "Tahoma", sans-serif; -webkit-tap-h
 .round svg { width: 56%; height: 56%; }
 .round[aria-pressed="false"] .wave-on { display: none; }
 .round[aria-pressed="true"] .wave-off { display: none; }
+.brand-logo {
+  position: absolute; z-index: 2; left: max(14px, 1.6vw); top: max(14px, 2vh);
+  width: clamp(112px, 12vw, 190px); height: auto; padding: 5px 7px;
+  border: 2px solid rgba(31, 39, 87, .18); border-radius: 12px;
+  background: #fff; box-shadow: 0 4px 0 rgba(60, 40, 90, .28);
+}
 
 /* ---------- placement (landscape default, portrait below) ---------- */
 .p-santa { transform: translate(335px, 836px); }
@@ -94,6 +100,7 @@ body { font-family: "Mali", "Leelawadee UI", "Tahoma", sans-serif; -webkit-tap-h
   .title { top: calc(max(14px, 2vh) + clamp(52px, 4.2vw, 72px) + 1.2vh); max-width: 94vw; font-size: clamp(28px, min(9.4vw, 5.2vh), 76px); }
   .title span { display: block; }
   .cta { font-size: clamp(20px, min(6vw, 3.4vh), 40px); bottom: 4.5vh; }
+  .brand-logo { width: clamp(88px, 24vw, 130px); padding: 4px 5px; border-radius: 10px; }
 }
 
 /* ---------- motion ---------- */
@@ -544,6 +551,41 @@ textarea, input { font: inherit; font-weight: 600; font-size: max(16px, 1.15vw);
       <path d="M0 -9.500 V9.500 M-8.200 -4.750 L8.200 4.750 M-8.200 4.750 L8.200 -4.750" stroke="#5f9fe0" stroke-width="3.4" stroke-linecap="round" fill="none"/>
       <circle r="2.4" fill="#fff"/>
     </g>
+    <g id="o-train" stroke="#5a3a48" stroke-width="2.8" stroke-linejoin="round">
+      <path d="M-17 1 H10 L17 7 V13 H-17Z" fill="#e2504a"/>
+      <path d="M-11 -10 H2 V1 H-11Z" fill="#7fa6ea"/>
+      <path d="M-8 -16 H-3 V-10 H-8Z" fill="#ffd05a"/>
+      <path d="M3 5 H11 V10 H3Z" fill="#fffaf2"/>
+      <circle cx="-10" cy="14" r="3.7" fill="#ffd05a"/>
+      <circle cx="10" cy="14" r="3.7" fill="#ffd05a"/>
+    </g>
+    <g id="o-robot" stroke="#5a3a48" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0 -18 V-14 M-3 -18 H3" fill="none"/>
+      <rect x="-12" y="-13" width="24" height="17" rx="5" fill="#7fa6ea"/>
+      <circle cx="-5" cy="-6" r="2" fill="#ffd05a" stroke="none"/>
+      <circle cx="5" cy="-6" r="2" fill="#ffd05a" stroke="none"/>
+      <path d="M-5 0 H5" fill="none"/>
+      <rect x="-10" y="6" width="20" height="13" rx="4" fill="#e2504a"/>
+      <path d="M-10 9 L-16 13 M10 9 L16 13 M-5 19 V22 M5 19 V22" fill="none"/>
+    </g>
+    <g id="o-doll" stroke="#5a3a48" stroke-width="2.6" stroke-linejoin="round">
+      <path d="M-11 -11 Q-15 -19 -8 -19 Q0 -24 8 -19 Q15 -19 11 -10 L9 -4 H-9Z" fill="#8d5c48"/>
+      <circle cy="-9" r="8" fill="#ffd8bd"/>
+      <circle cx="-3" cy="-10" r="1.2" fill="#5a3a48" stroke="none"/>
+      <circle cx="3" cy="-10" r="1.2" fill="#5a3a48" stroke="none"/>
+      <path d="M-3 -5 Q0 -3 3 -5" fill="none"/>
+      <path d="M-7 0 Q0 -4 7 0 L15 17 H-15Z" fill="#f7b6cc"/>
+      <path d="M0 1 V16" fill="none" stroke="#e2504a" stroke-width="2"/>
+    </g>
+    <g id="o-teddy" stroke="#5a3a48" stroke-width="2.8" stroke-linejoin="round">
+      <circle cx="-9" cy="-13" r="6" fill="#c98955"/>
+      <circle cx="9" cy="-13" r="6" fill="#c98955"/>
+      <circle cy="-9" r="12" fill="#d99b66"/>
+      <ellipse cy="9" rx="12" ry="11" fill="#c98955"/>
+      <ellipse cy="-5" rx="5" ry="4" fill="#fff0d6" stroke="none"/>
+      <circle cy="-7" r="2" fill="#5a3a48" stroke="none"/>
+      <path d="M-3 3 L0 0 L3 3 L0 6Z" fill="#e2504a"/>
+    </g>
     <g id="slot-ring">
       <circle r="17" fill="#fff6c9" opacity=".45"/>
       <circle r="12" fill="none" stroke="#fff3b0" stroke-width="4.5"/>
@@ -824,6 +866,8 @@ textarea, input { font: inherit; font-weight: 600; font-size: max(16px, 1.15vw);
 
 <h1 class="title" id="title" aria-live="polite"><span class="t1"></span> <span class="t2"></span></h1>
 
+<img class="brand-logo" src="assets/spark-coding-lab.png" alt="Spark Coding Lab Korat" draggable="false">
+
 <div class="hud">
   <button class="round" id="skip" type="button" hidden data-i18n-label="skip">
     <svg viewBox="0 0 32 32" fill="currentColor"><path d="M5 7l11 9-11 9zM16 7l11 9-11 9z"/></svg>
@@ -853,6 +897,10 @@ textarea, input { font: inherit; font-weight: 600; font-size: max(16px, 1.15vw);
       <button class="orn-btn" type="button" aria-pressed="false" data-orn="cane" data-i18n-label="orn.cane"><svg viewBox="-20 -22 44 46"><use href="#o-cane"/></svg></button>
       <button class="orn-btn" type="button" aria-pressed="false" data-orn="bell" data-i18n-label="orn.bell"><svg viewBox="-22 -22 44 44"><use href="#o-bell"/></svg></button>
       <button class="orn-btn" type="button" aria-pressed="false" data-orn="flake" data-i18n-label="orn.flake"><svg viewBox="-22 -22 44 44"><use href="#o-flake"/></svg></button>
+      <button class="orn-btn" type="button" aria-pressed="false" data-orn="train" data-i18n-label="orn.train"><svg viewBox="-22 -22 44 44"><use href="#o-train"/></svg></button>
+      <button class="orn-btn" type="button" aria-pressed="false" data-orn="robot" data-i18n-label="orn.robot"><svg viewBox="-22 -22 44 44"><use href="#o-robot"/></svg></button>
+      <button class="orn-btn" type="button" aria-pressed="false" data-orn="doll" data-i18n-label="orn.doll"><svg viewBox="-22 -22 44 44"><use href="#o-doll"/></svg></button>
+      <button class="orn-btn" type="button" aria-pressed="false" data-orn="teddy" data-i18n-label="orn.teddy"><svg viewBox="-22 -22 44 44"><use href="#o-teddy"/></svg></button>
     </div>
     <div class="row">
       <div class="count" id="count" aria-hidden="true"><span>★</span><span>★</span><span>★</span></div>
@@ -862,6 +910,7 @@ textarea, input { font: inherit; font-weight: 600; font-size: max(16px, 1.15vw);
 
   <section data-v="wish">
     <div class="cats" id="cats" role="radiogroup">
+      <button class="chip cat" type="button" role="radio" data-cat="fun">🧸 <span data-i18n="cat.fun"></span></button>
       <button class="chip cat" type="button" role="radio" data-cat="happy">🎁 <span data-i18n="cat.happy"></span></button>
       <button class="chip cat" type="button" role="radio" data-cat="family">❤️ <span data-i18n="cat.family"></span></button>
       <button class="chip cat" type="button" role="radio" data-cat="dream">⭐ <span data-i18n="cat.dream"></span></button>
@@ -980,11 +1029,12 @@ textarea, input { font: inherit; font-weight: 600; font-size: max(16px, 1.15vw);
       'letter.tap': 'Tap to open', 'letter.dear': 'Dear Little Friend,', 'letter.body': 'Christmas is a magical time for wishes. Would you like to make a special wish with me?', 'letter.sign': '— Santa', 'letter.go': "Let's Go!",
       'say.dec1': 'Great job! {n} more to go!', 'decorate.help': 'Help me',
       'orn.red': 'Red ball', 'orn.blue': 'Blue ball', 'orn.star': 'Golden star', 'orn.cane': 'Candy cane', 'orn.bell': 'Christmas bell', 'orn.flake': 'Snowflake',
+      'orn.train': 'Toy train', 'orn.robot': 'Toy robot', 'orn.doll': 'Doll', 'orn.teddy': 'Teddy bear',
       'nav.back': '← Back', 'nav.light': 'Light it up! ✦', 'nav.send': '✨ Send My Wish',
-      'cat.happy': 'Happiness', 'cat.family': 'Family & Friends', 'cat.dream': 'My Dreams', 'cat.health': 'Health & Peace',
+      'cat.fun': 'Fun wishes', 'cat.happy': 'Happiness', 'cat.family': 'Family & Friends', 'cat.dream': 'My Dreams', 'cat.health': 'Health & Peace',
       'wish.label': 'Write your wish', 'wish.ph': 'I wish…', 'wish.name': 'Your name (if you like)', 'wish.name_ph': 'Your name', 'wish.private': 'Your wish stays on this device only.',
       'modal.close': 'Close', 'modal.remove': 'Remove', 'spot': 'Empty spot on the tree', 'star': 'Wish star',
-      ideas: { happy: ['I wish everyone smiles every day.', 'I wish for a fun Christmas party.', 'I wish for lots of laughter.'], family: ['I wish my family is always together.', 'I wish to play with my friends more.', 'I wish Grandma and Grandpa are happy.'], dream: ['When I grow up I want to be…', 'I wish to learn something new.', 'I wish to see snow one day.'], health: ['I wish everyone stays healthy.', 'I wish for a peaceful world.', 'I wish all animals are safe.'] }
+      ideas: { fun: ['I wish I could go on another trip.', 'I wish for a new toy.', 'I wish I could sleep in.', 'I wish I could see dinosaurs.'], happy: ['I wish everyone smiles every day.', 'I wish for a fun Christmas party.', 'I wish for lots of laughter.'], family: ['I wish my family is always together.', 'I wish to play with my friends more.', 'I wish Grandma and Grandpa are happy.'], dream: ['When I grow up I want to be…', 'I wish to learn something new.', 'I wish to see snow one day.'], health: ['I wish everyone stays healthy.', 'I wish for a peaceful world.', 'I wish all animals are safe.'] }
     },
     th: {
       'title.town1': 'ยินดีต้อนรับสู่', 'title.town2': 'เมืองคริสต์มาส!', 'title.lit1': 'ว้าว!', 'title.lit2': 'ต้นไม้มีเวทมนตร์แล้ว!',
@@ -994,16 +1044,17 @@ textarea, input { font: inherit; font-weight: 600; font-size: max(16px, 1.15vw);
       'letter.tap': 'แตะเพื่อเปิดจดหมาย', 'letter.dear': 'ถึงเพื่อนตัวน้อย', 'letter.body': 'คริสต์มาสคือช่วงเวลาแห่งเวทมนตร์และคำอธิษฐาน มาอธิษฐานเรื่องพิเศษด้วยกันกับฉันไหม?', 'letter.sign': '— ซานต้า', 'letter.go': 'ไปกันเลย!',
       'say.dec1': 'เก่งมาก! อีก {n} ชิ้นนะ', 'decorate.help': 'ช่วยหน่อย',
       'orn.red': 'ลูกบอลแดง', 'orn.blue': 'ลูกบอลฟ้า', 'orn.star': 'ดาวทอง', 'orn.cane': 'ไม้เท้าลูกกวาด', 'orn.bell': 'กระดิ่ง', 'orn.flake': 'เกล็ดหิมะ',
+      'orn.train': 'รถไฟของเล่น', 'orn.robot': 'หุ่นยนต์', 'orn.doll': 'ตุ๊กตา', 'orn.teddy': 'ตุ๊กตาหมี',
       'nav.back': '← กลับ', 'nav.light': 'เปิดไฟ! ✦', 'nav.send': '✨ ส่งคำอธิษฐาน',
-      'cat.happy': 'ความสุข', 'cat.family': 'ครอบครัวและเพื่อน', 'cat.dream': 'ความฝัน', 'cat.health': 'สุขภาพและความสงบ',
+      'cat.fun': 'เรื่องสนุกของหนู', 'cat.happy': 'ความสุข', 'cat.family': 'ครอบครัวและเพื่อน', 'cat.dream': 'ความฝัน', 'cat.health': 'สุขภาพและความสงบ',
       'wish.label': 'เขียนคำอธิษฐาน', 'wish.ph': 'ขอให้…', 'wish.name': 'ชื่อเล่น (ไม่ใส่ก็ได้)', 'wish.name_ph': 'ชื่อเล่น', 'wish.private': 'คำอธิษฐานเก็บไว้ในเครื่องนี้เท่านั้น',
       'modal.close': 'ปิด', 'modal.remove': 'ลบ', 'spot': 'จุดว่างบนต้นไม้', 'star': 'ดาวคำอธิษฐาน',
-      ideas: { happy: ['ขอให้ทุกคนยิ้มได้ทุกวัน', 'ขอให้ปาร์ตี้คริสต์มาสสนุกมาก ๆ', 'ขอให้มีเสียงหัวเราะเยอะ ๆ'], family: ['ขอให้ครอบครัวอยู่ด้วยกันตลอดไป', 'ขอให้ได้เล่นกับเพื่อนบ่อย ๆ', 'ขอให้คุณตาคุณยายมีความสุข'], dream: ['โตขึ้นอยากเป็น…', 'ขอให้ได้เรียนรู้สิ่งใหม่ ๆ', 'ขอให้ได้เห็นหิมะสักครั้ง'], health: ['ขอให้ทุกคนแข็งแรง', 'ขอให้โลกสงบสุข', 'ขอให้สัตว์ทุกตัวปลอดภัย'] }
+      ideas: { fun: ['ขอให้ได้ไปเที่ยวอีก', 'ขอให้ได้ของเล่นชิ้นใหม่', 'ขอให้นอนตื่นสาย', 'ขอให้ได้ไปดูไดโนเสาร์'], happy: ['ขอให้ทุกคนยิ้มได้ทุกวัน', 'ขอให้ปาร์ตี้คริสต์มาสสนุกมาก ๆ', 'ขอให้มีเสียงหัวเราะเยอะ ๆ'], family: ['ขอให้ครอบครัวอยู่ด้วยกันตลอดไป', 'ขอให้ได้เล่นกับเพื่อนบ่อย ๆ', 'ขอให้คุณตาคุณยายมีความสุข'], dream: ['โตขึ้นอยากเป็น…', 'ขอให้ได้เรียนรู้สิ่งใหม่ ๆ', 'ขอให้ได้เห็นหิมะสักครั้ง'], health: ['ขอให้ทุกคนแข็งแรง', 'ขอให้โลกสงบสุข', 'ขอให้สัตว์ทุกตัวปลอดภัย'] }
     }
   };
   const t = (k, vars) => { let s = T[S.lang][k] ?? T.en[k] ?? k; if (vars) for (const v in vars) s = s.replace('{' + v + '}', vars[v]); return s; };
   const line = id => (LINES[id] || {})[S.lang] || (LINES[id] || {}).en || '';
-  const CAT = { happy: '🎁', family: '❤️', dream: '⭐', health: '🌈' };
+  const CAT = { fun: '🧸', happy: '🎁', family: '❤️', dream: '⭐', health: '🌈' };
 
   /* ---------------- sound: effects and the music box are made in the browser, both start after the first tap ---------------- */
   const sfx = (() => {
@@ -1206,7 +1257,7 @@ textarea, input { font: inherit; font-weight: 600; font-size: max(16px, 1.15vw);
 
   /* ---------------- the tree ---------------- */
   const SLOTS = [[-104, -84], [-52, -72], [0, -70], [52, -72], [104, -84], [-72, -166], [-24, -158], [24, -158], [72, -166], [-36, -246], [36, -246], [0, -254], [0, -302]];
-  const TYPES = ['red', 'blue', 'star', 'cane', 'bell', 'flake'];
+  const TYPES = ['red', 'blue', 'star', 'cane', 'bell', 'flake', 'train', 'robot', 'doll', 'teddy'];
   const busy = new Set();
   let sel = null, lastPlaced = -1;
   const renderTree = () => {
@@ -1348,7 +1399,7 @@ textarea, input { font: inherit; font-weight: 600; font-size: max(16px, 1.15vw);
   card.addEventListener('click', () => { if (cardId != null) showWish(cardId); });
 
   /* ---------------- the wish form ---------------- */
-  let cat = 'happy';
+  let cat = 'fun';
   const syncCats = () => {
     $$('#cats .cat').forEach(b => b.setAttribute('aria-checked', b.dataset.cat === cat));
     const box = $('#ideas'); box.textContent = '';

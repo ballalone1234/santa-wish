@@ -3,11 +3,13 @@
 A Christmas wish page for children. Visitors decorate a tree with Santa, Ellie the Elf and Rudy the Reindeer, light it up, and send a wish up into the sky as a star. Every wish saved on the device takes a turn in the sky, one at a time, in random order.
 
 - Thai and English, phone, tablet and desktop
+- Toy decorations and child-friendly wish ideas, with the original wish categories still available
+- Spark Coding Lab Korat branding
 - No sign-up. Wishes stay in the browser (localStorage) and are never sent anywhere.
 - Character voices: ElevenLabs. Music box and sound effects: made in the browser.
 
 ## Run
-Open `index.html` in a browser. It needs the `fonts/` and `voice/` folders next to it.
+Open `index.html` in a browser. It needs the `assets/`, `fonts/` and `voice/` folders next to it.
 
 ## Edit
 The source is in `src/`. After a change, rebuild `index.html`:

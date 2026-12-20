@@ -81,6 +81,41 @@
       <path d="M0 -9.500 V9.500 M-8.200 -4.750 L8.200 4.750 M-8.200 4.750 L8.200 -4.750" stroke="#5f9fe0" stroke-width="3.4" stroke-linecap="round" fill="none"/>
       <circle r="2.4" fill="#fff"/>
     </g>
+    <g id="o-train" stroke="#5a3a48" stroke-width="2.8" stroke-linejoin="round">
+      <path d="M-17 1 H10 L17 7 V13 H-17Z" fill="#e2504a"/>
+      <path d="M-11 -10 H2 V1 H-11Z" fill="#7fa6ea"/>
+      <path d="M-8 -16 H-3 V-10 H-8Z" fill="#ffd05a"/>
+      <path d="M3 5 H11 V10 H3Z" fill="#fffaf2"/>
+      <circle cx="-10" cy="14" r="3.7" fill="#ffd05a"/>
+      <circle cx="10" cy="14" r="3.7" fill="#ffd05a"/>
+    </g>
+    <g id="o-robot" stroke="#5a3a48" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0 -18 V-14 M-3 -18 H3" fill="none"/>
+      <rect x="-12" y="-13" width="24" height="17" rx="5" fill="#7fa6ea"/>
+      <circle cx="-5" cy="-6" r="2" fill="#ffd05a" stroke="none"/>
+      <circle cx="5" cy="-6" r="2" fill="#ffd05a" stroke="none"/>
+      <path d="M-5 0 H5" fill="none"/>
+      <rect x="-10" y="6" width="20" height="13" rx="4" fill="#e2504a"/>
+      <path d="M-10 9 L-16 13 M10 9 L16 13 M-5 19 V22 M5 19 V22" fill="none"/>
+    </g>
+    <g id="o-doll" stroke="#5a3a48" stroke-width="2.6" stroke-linejoin="round">
+      <path d="M-11 -11 Q-15 -19 -8 -19 Q0 -24 8 -19 Q15 -19 11 -10 L9 -4 H-9Z" fill="#8d5c48"/>
+      <circle cy="-9" r="8" fill="#ffd8bd"/>
+      <circle cx="-3" cy="-10" r="1.2" fill="#5a3a48" stroke="none"/>
+      <circle cx="3" cy="-10" r="1.2" fill="#5a3a48" stroke="none"/>
+      <path d="M-3 -5 Q0 -3 3 -5" fill="none"/>
+      <path d="M-7 0 Q0 -4 7 0 L15 17 H-15Z" fill="#f7b6cc"/>
+      <path d="M0 1 V16" fill="none" stroke="#e2504a" stroke-width="2"/>
+    </g>
+    <g id="o-teddy" stroke="#5a3a48" stroke-width="2.8" stroke-linejoin="round">
+      <circle cx="-9" cy="-13" r="6" fill="#c98955"/>
+      <circle cx="9" cy="-13" r="6" fill="#c98955"/>
+      <circle cy="-9" r="12" fill="#d99b66"/>
+      <ellipse cy="9" rx="12" ry="11" fill="#c98955"/>
+      <ellipse cy="-5" rx="5" ry="4" fill="#fff0d6" stroke="none"/>
+      <circle cy="-7" r="2" fill="#5a3a48" stroke="none"/>
+      <path d="M-3 3 L0 0 L3 3 L0 6Z" fill="#e2504a"/>
+    </g>
     <g id="slot-ring">
       <circle r="17" fill="#fff6c9" opacity=".45"/>
       <circle r="12" fill="none" stroke="#fff3b0" stroke-width="4.5"/>

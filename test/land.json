@@ -6,6 +6,6 @@
  {"expect":"(()=>{const p=document.querySelector('#panel').getBoundingClientRect(),n=document.querySelector('#next').getBoundingClientRect();return n.bottom<=p.bottom-4&&n.top>=p.top&&p.bottom<=innerHeight})()","note":"phone landscape: Send button always visible (wish)"},
  {"size":[390,844,true],"nav":"?demo=1&lang=th&v=decorate"},
  {"wait":1200,"shot":"y04-phone-decorate"},
- {"expect":"(()=>{const p=document.querySelector('#panel').getBoundingClientRect();return [...document.querySelectorAll('.orn-btn')].every(b=>{const r=b.getBoundingClientRect();return r.left>=p.left&&r.right<=p.right-4})})()","note":"phone: all 6 ornaments inside the panel"},
+ {"expect":"(()=>{const p=document.querySelector('#panel').getBoundingClientRect();return [...document.querySelectorAll('.orn-btn')].every(b=>{const r=b.getBoundingClientRect();return r.left>=p.left&&r.right<=p.right-4})})()","note":"phone: all ornaments inside the panel"},
  {"size":[1600,900,false],"nav":""}
 ]
