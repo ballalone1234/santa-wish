@@ -1312,26 +1312,33 @@ textarea, input { font: inherit; font-weight: 600; font-size: max(16px, 1.15vw);
     $('#help').disabled = !freeSlots().length;
   };
   // tap a decoration then a glowing spot — or drag it straight onto the tree
-  let dragged = false;
+  let dragged = false, drag = null;
   $('#tray').addEventListener('click', e => { const b = e.target.closest('.orn-btn'); if (!b) return; if (dragged) { dragged = false; return; } sfx.click(); select(sel === b.dataset.orn ? null : b.dataset.orn); });
+  const moveDrag = ev => {
+    if (!drag || ev.pointerId !== drag.pointerId) return;
+    if (!drag.ghost && Math.hypot(ev.clientX - drag.sx, ev.clientY - drag.sy) > 10) { drag.ghost = flyEl('', ornSvg(drag.type), ev.clientX, ev.clientY); select(drag.type); }
+    if (drag.ghost) drag.ghost.style.transform = `translate(${ev.clientX}px, ${ev.clientY}px) scale(1.2)`;
+  };
+  const endDrag = (ev, cancelled = false) => {
+    if (!drag || ev.pointerId !== drag.pointerId) return;
+    const current = drag; drag = null;
+    if (!current.ghost) return;
+    current.ghost.remove();
+    if (cancelled) return;
+    dragged = true; setTimeout(() => { dragged = false; }, 50);
+    let best = null, bd = 95;
+    for (const i of freeSlots()) { const [x, y] = mid(slotRect(i)), d = Math.hypot(x - ev.clientX, y - ev.clientY); if (d < bd) { bd = d; best = i; } }
+    if (best != null) place(best, current.type, [ev.clientX, ev.clientY]); else sfx.soft();
+  };
   $('#tray').addEventListener('pointerdown', e => {
-    const b = e.target.closest('.orn-btn'); if (!b) return;
-    const type = b.dataset.orn, sx = e.clientX, sy = e.clientY; let ghost = null;
+    const b = e.target.closest('.orn-btn'); if (!b || !e.isPrimary || drag) return;
+    drag = { pointerId: e.pointerId, type: b.dataset.orn, sx: e.clientX, sy: e.clientY, ghost: null };
     b.setPointerCapture(e.pointerId);
-    const move = ev => {
-      if (!ghost && Math.hypot(ev.clientX - sx, ev.clientY - sy) > 10) { ghost = flyEl('', ornSvg(type), ev.clientX, ev.clientY); select(type); }
-      if (ghost) ghost.style.transform = `translate(${ev.clientX}px, ${ev.clientY}px) scale(1.2)`;
-    };
-    const up = ev => {
-      b.removeEventListener('pointermove', move); b.removeEventListener('pointerup', up); b.removeEventListener('pointercancel', up);
-      if (!ghost) return;
-      dragged = true; setTimeout(() => { dragged = false; }, 50); ghost.remove();
-      let best = null, bd = 95;
-      for (const i of freeSlots()) { const [x, y] = mid(slotRect(i)), d = Math.hypot(x - ev.clientX, y - ev.clientY); if (d < bd) { bd = d; best = i; } }
-      if (best != null) place(best, type, [ev.clientX, ev.clientY]); else sfx.soft();
-    };
-    b.addEventListener('pointermove', move); b.addEventListener('pointerup', up); b.addEventListener('pointercancel', up);
   });
+  addEventListener('pointermove', moveDrag);
+  addEventListener('pointerup', endDrag);
+  addEventListener('pointercancel', ev => endDrag(ev, true));
+  addEventListener('lostpointercapture', ev => endDrag(ev, true));
   const slotTap = g => { const type = sel || pick(TYPES); place(+g.dataset.slot, type, trayMid(type)); };
   $('#tree-slots').addEventListener('click', e => { const g = e.target.closest('.slot'); if (g) slotTap(g); });
   $('#tree-slots').addEventListener('keydown', e => { const g = e.target.closest('.slot'); if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); slotTap(g); } });
